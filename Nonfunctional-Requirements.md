@@ -9,4 +9,4 @@
 | 07 | The application should be able to handle high traffic and requests from multiple users simultaneously                                   |          |
 | 08 | The application should be able to send timely notifications to user telling him he has not ordered lunch for today yet                  |          |
 | 09 | The application should do data backups                                                                                                  |          |
-| 10 | The application should support English, Russian and Romanian languages                                                                  |          |                                                                                
+| 10 | The application should have a robust maintenance plan in place to ensure that it is always up to date and functioning properly          |          |                                                                                
