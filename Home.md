@@ -1,6 +1,8 @@
 # Contents
 * The Idea
 * Why Business Lunch Provider?
+* [Functional Requirements](https://github.com/Shaderock/business-lunch-provider/wiki/Functional-Requirements)
+* [Nonfunctional Requirements](https://github.com/Shaderock/business-lunch-provider/wiki/Nonfunctional-Requirements)
 
 ## The Idea
 A multiplatform web and mobile application that allows businesses to easily order lunches from multiple suppliers that have their own delivery system with customizable order options and preferences.
