@@ -16,6 +16,7 @@
 | 07 | As a supplier, I want to be able to set limits on the number of orders I can receive in a given time period, so that I can manage my workload and ensure that I can fulfill all orders in a timely manner ||
 | 08 | As a supplier, I want to receive a notification with an option to accept or to reject a subscription from a company, so as to make sure I am able to deliver ||
 | 09 | As a supplier, I want to configure the minimal delivery time, so that I have enough time to prepare the order ||
+| 10 | As a supplier, I want to configure the period of time I could deliver the orders within, so that I am sure there will be no orders outside acceptable time ||
 
 | ## | Company Administrator Story                                                                                                            | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
