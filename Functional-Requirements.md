@@ -18,6 +18,7 @@
 | 08 | As a supplier, I want to receive a notification with an option to accept or to reject a subscription from a company, so as to make sure I am able to deliver ||
 | 09 | As a supplier, I want to configure the minimal delivery time, so that I have enough time to prepare the order ||
 | 10 | As a supplier, I want to configure the period of time I could deliver the orders within, so that I am sure there will be no orders outside acceptable time ||
+| 11 | As a supplier, I want to add a discount (percentage) for all options per company, so that I could reward businesses with large amounts of employees' orders
 
 | ## | Company Administrator Story                                                                                                            | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
