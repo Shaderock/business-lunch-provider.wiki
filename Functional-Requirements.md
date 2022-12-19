@@ -28,6 +28,7 @@
 | 04 | As a company administrator, I want to be able to track orders and view analytics on the application, so that I can monitor our usage and identify opportunities to improve our ordering process ||
 | 05 | As a company administrator, I want to be able to add and remove suppliers from our approved list, so that we can manage our relationships with them and ensure that we are getting the best service ||
 | 06 | As a company administrator, I want to be able to set up and manage lunch discounts or cover for my employees on the application, so that I can offer them perks and incentives for using the service || 
+| 07 | As a company administrator, I want to manage employees' orders, so that I could send a correct lunch request
 
 | ## | Employee Story                                                                                                                         | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|                                       
