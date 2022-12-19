@@ -1,13 +1,14 @@
 | ## | User Story                                                                                                                             | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| 01 | As a user, I want to create my company organization because I want to manage it                                                        |          |
-| 02 | As a user, I want to create my supplier organization because I want to manage it                                                       |          |          
-| 03 | As a user, I want to sign up into the application so as to be able to sign in into the application                                     |          |
-| 04 | As a user, I want to sign in into the application so as to use it                                                                      |          |
+| 01 | As a user, I want to create my company organization because I want to manage it ||
+| 02 | As a user, I want to create my supplier organization because I want to manage it ||          
+| 03 | As a user, I want to sign up into the application so as to be able to sign in into the application ||
+| 04 | As a user, I want to sign in into the application so as to use it ||
+| 05 | As a user, I want to see all the suppliers registered in the application so as to know the current and possible suppliers to order from || 
 
 | ## | Supplier Story                                                                                                                         | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| 01 | As a supplier, I want to be able to create a profile for my business on the application, so that I can list my essential information ||                                                                                                     
+| 01 | As a supplier, I want to be able to manage my business' profile on the application, so that I can keep it up to date ||                                                                                                     
 | 02 | As a supplier, I want to be able to receive orders from businesses through the application, so that I can track and fulfill them efficiently ||         
 | 03 | As a supplier, I want to configure minimum amount of employee orders needed from a company, so as to fullfill my business needs ||
 | 04 | As a supplier, I want to be able to view analytics and performance metrics on the application, so that I can track my business's success and identify areas for improvement ||
@@ -20,16 +21,15 @@
 
 | ## | Company Administrator Story                                                                                                            | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| 01 | As a company administrator, I want to be able to create a profile for my business, so that I can list my essential information ||                                                                                                     
-| 02 | As a company administrator, I want to add, edit and delete employees so as to manage their orders                                      |          |
-| 03 | As a company administrator, I want to manage the delivery address so that the supplier knew where to deliver the order                 |          |                                        
+| 01 | As a company administrator, I want to be able to manage my business' profile on the application, so that I can keep it up to date ||                                                                                                     
+| 02 | As a company administrator, I want to add, edit and delete employees so as to manage their orders ||
+| 03 | As a company administrator, I want to manage the delivery address so that the supplier knew where to deliver the order ||                                        
 | 04 | As a company administrator, I want to be able to track orders and view analytics on the application, so that I can monitor our usage and identify opportunities to improve our ordering process ||
 | 05 | As a company administrator, I want to be able to add and remove suppliers from our approved list, so that we can manage our relationships with them and ensure that we are getting the best service ||
 | 06 | As a company administrator, I want to be able to set up and manage lunch discounts or cover for my employees on the application, so that I can offer them perks and incentives for using the service || 
 
 | ## | Employee Story                                                                                                                         | Issue    |
-|----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| 01 | As an employee, I want to see all the suppliers registered in the application so as to be able to suggest another supplier ||                                        
+|----|----------------------------------------------------------------------------------------------------------------------------------------|----------|                                       
 | 02 | As an employee, I want to make an order from a supplier my company has a subscription so as to have a lunch for that day ||          
 | 03 | As an employee, I want to be able to view and track the status of my orders on the application, so that I can stay informed about when my food will be delivered ||  
 | 04 | As an employee, I want to be able to set and manage reminders and alerts on the application, so that I can stay organized and on top of my orders ||                            
