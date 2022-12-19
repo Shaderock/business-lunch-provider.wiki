@@ -23,8 +23,8 @@
 | ## | Company Administrator Story                                                                                                            | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
 | 01 | As a company administrator, I want to be able to manage my business' profile on the application, so that I can keep it up to date ||                                                                                                     
-| 02 | As a company administrator, I want to add, edit and delete employees so as to manage their orders ||
-| 03 | As a company administrator, I want to manage the delivery address so that the supplier knew where to deliver the order ||                                        
+| 02 | As a company administrator, I want to add, edit and delete employeesm so as to manage their orders ||
+| 03 | As a company administrator, I want to manage the delivery addressm so that the supplier knew where to deliver the order ||                                        
 | 04 | As a company administrator, I want to be able to track orders and view analytics on the application, so that I can monitor our usage and identify opportunities to improve our ordering process ||
 | 05 | As a company administrator, I want to be able to add and remove suppliers from our approved list, so that we can manage our relationships with them and ensure that we are getting the best service ||
 | 06 | As a company administrator, I want to be able to set up and manage lunch discounts or cover for my employees on the application, so that I can offer them perks and incentives for using the service || 
