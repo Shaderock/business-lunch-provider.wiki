@@ -34,4 +34,5 @@
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|                                       
 | 02 | As an employee, I want to make an order from a supplier my company has a subscription, so as to have a lunch for that day ||          
 | 03 | As an employee, I want to be able to view and track the status of my orders on the application, so that I can stay informed about when my food will be delivered ||  
-| 04 | As an employee, I want to be able to set and manage reminders and alerts on the application, so that I can stay organized and on top of my orders ||                            
+| 04 | As an employee, I want to be able to set and manage reminders and alerts on the application, so that I can stay organized and on top of my orders ||                  
+| 05 | As an employee, I want to see analytics of my own order, so as to keep track of my expenses ||          
