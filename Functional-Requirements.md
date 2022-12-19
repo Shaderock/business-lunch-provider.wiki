@@ -1,10 +1,10 @@
 | ## | User Story                                                                                                                             | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
-| 01 | As a user, I want to create my company organization because I want to manage it ||
-| 02 | As a user, I want to create my supplier organization because I want to manage it ||          
-| 03 | As a user, I want to sign up into the application so as to be able to sign in into the application ||
-| 04 | As a user, I want to sign in into the application so as to use it ||
-| 05 | As a user, I want to see all the suppliers registered in the application so as to know the current and possible suppliers to order from || 
+| 01 | As a user, I want to create my company organization, so that I could manage it ||
+| 02 | As a user, I want to create my supplier organization, so that I could manage it ||
+| 03 | As a user, I want to sign up into the application, so as to be able to sign in into the application ||
+| 04 | As a user, I want to sign in into the application, so as to use it ||
+| 05 | As a user, I want to see all the suppliers registered in the application, so as to know the current and possible suppliers to order from || 
 
 | ## | Supplier Story                                                                                                                         | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
@@ -14,7 +14,7 @@
 | 04 | As a supplier, I want to be able to view analytics and performance metrics on the application, so that I can track my business's success and identify areas for improvement ||
 | 05 | As a supplier, I want to be able to update my menu items and prices on the application, so that I can keep my business information current and attract more customers ||
 | 06 | As a supplier, I want to be able to communicate with businesses through the application, so that I can address any questions or concerns about their orders ||
-| 07 | As a supplier, I want to be able to set limits on the number of orders I can receive in a given time period, so that I can manage my workload and ensure that I can fulfill all orders in a timely manner ||
+| 07 | As a supplier, I want to be able to set limits on the number of orders I can receive in a given time period, so that I could manage my workload and ensure that I can fulfill all orders in a timely manner ||
 | 08 | As a supplier, I want to receive a notification with an option to accept or to reject a subscription from a company, so as to make sure I am able to deliver ||
 | 09 | As a supplier, I want to configure the minimal delivery time, so that I have enough time to prepare the order ||
 | 10 | As a supplier, I want to configure the period of time I could deliver the orders within, so that I am sure there will be no orders outside acceptable time ||
@@ -23,7 +23,7 @@
 | ## | Company Administrator Story                                                                                                            | Issue    |
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
 | 01 | As a company administrator, I want to be able to manage my business' profile on the application, so that I can keep it up to date ||                                                                                                     
-| 02 | As a company administrator, I want to add, edit and delete employeesm so as to manage their orders ||
+| 02 | As a company administrator, I want to add, edit and delete employeesm, so as to manage their orders ||
 | 03 | As a company administrator, I want to manage the delivery addressm so that the supplier knew where to deliver the order ||                                        
 | 04 | As a company administrator, I want to be able to track orders and view analytics on the application, so that I can monitor our usage and identify opportunities to improve our ordering process ||
 | 05 | As a company administrator, I want to be able to add and remove suppliers from our approved list, so that we can manage our relationships with them and ensure that we are getting the best service ||
