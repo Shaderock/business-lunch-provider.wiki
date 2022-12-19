@@ -10,7 +10,7 @@
 |----|----------------------------------------------------------------------------------------------------------------------------------------|----------|
 | 01 | As a supplier, I want to be able to manage my business' profile on the application, so that I can keep it up to date ||                                                                                                     
 | 02 | As a supplier, I want to be able to receive orders from businesses through the application, so that I can track and fulfill them efficiently ||         
-| 03 | As a supplier, I want to configure minimum amount of employee orders needed from a company, so as to fullfill my business needs ||
+| 03 | As a supplier, I want to configure minimum amount of employees' orders needed from a company, so as to fullfill my business needs ||
 | 04 | As a supplier, I want to be able to view analytics and performance metrics on the application, so that I can track my business's success and identify areas for improvement ||
 | 05 | As a supplier, I want to be able to update my menu items and prices on the application, so that I can keep my business information current and attract more customers ||
 | 06 | As a supplier, I want to be able to communicate with businesses through the application, so that I can address any questions or concerns about their orders ||
