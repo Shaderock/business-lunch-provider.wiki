@@ -7,6 +7,6 @@
 | 05 | The application should have a fast response time and minimal downtime to ensure a seamless user experience                              |          |
 | 06 | The application should be compatible with modern web and mobile platforms and devices                                                   |          |
 | 07 | The application should be able to handle high traffic and requests from multiple users simultaneously                                   |          |
-| 08 | The application should be able to send timely notifications to user telling him he has not ordered lunch for today yet                  |          |
+| 08 | The application should be able to send timely notifications to user telling him he has not ordered lunch for today yet |[EB-03](https://github.com/Shaderock/business-lunch-provider/issues/21), [EW-03](https://github.com/Shaderock/business-lunch-provider/issues/44), EM-03|
 | 09 | The application should do data backups                                                                                                  |          |
 | 10 | The application should have a robust maintenance plan in place to ensure that it is always up to date and functioning properly          |          |                                                                                
