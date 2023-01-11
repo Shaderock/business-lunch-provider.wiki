@@ -4,3 +4,4 @@
 * [Functional Requirements](https://github.com/Shaderock/business-lunch-provider/wiki/Functional-Requirements)
 * [Nonfunctional Requirements](https://github.com/Shaderock/business-lunch-provider/wiki/Nonfunctional-Requirements)
 * [Backlog](https://github.com/users/Shaderock/projects/1/views/5)
+* [UX / UI Design](https://github.com/Shaderock/business-lunch-provider/wiki/UX-UI-Design)
