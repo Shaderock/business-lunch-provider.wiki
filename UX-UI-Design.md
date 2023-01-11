@@ -4,9 +4,9 @@ During the UX/UI stage of the project, some artifacts were created in order to h
 # Personas
 ## Persona Groups
 There are 3 main Persona Groups:
-Employee - these people can make orders according to their company’s suppliers subscriptions
-Company administrator - these people monitor, validate and make the final request to the supplier
-Supplier - these people want to sell their business lunches to the companies
+1. Employee - these people can make orders according to their company’s suppliers subscriptions
+2. Company administrator - these people monitor, validate and make the final request to the supplier
+3. Supplier - these people want to sell their business lunches to the companies
 ## Persona Page
 [User Persona (Figma)](https://www.figma.com/file/79RafYIaiGhjpPbVo7FmpU/Employee-User-Persona?t=SHEWaoQaDXhM2Fxn-6)
 # Use Cases / Scenarios / Customer Journey Map
