@@ -7,6 +7,8 @@
 * npm
 * Vite
 # How to start project
+Initialize database as described on [Initialize Database](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration#initialize-database) page
+
 ## IntelliJ IDEA Ultimate
 1. Clone git repository
 2. Run BackendApplication run config
