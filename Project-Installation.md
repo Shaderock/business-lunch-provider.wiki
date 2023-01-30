@@ -20,9 +20,9 @@ Create TOKEN_VAULT environment variable with any value
 ## IntelliJ IDEA Ultimate
 1. Clone git repository
 2. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) (if database was installed manually, exclude it from services list)
-3. Run DiscoveryApplication.java with **dev **profile
-4. Run BackendApplication.java with **dev **profile
-5. Run MonitoringApplication.java with **dev **profile
+3. Run DiscoveryApplication.java with **dev** profile
+4. Run BackendApplication.java with **dev** profile
+5. Run MonitoringApplication.java with **dev** profile
 6. Run npm install on frontend module
 7. Run npm dev run config on frontend module
 8. Connect to http://localhost:4545
@@ -30,11 +30,11 @@ Create TOKEN_VAULT environment variable with any value
 1. Clone git repository
 2. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) (if database was installed manually, exclude it from services list)
 2. spring-boot-maven-plugin: repackage on discovery module
-3. spring-boot-maven-plugin: run on discovery module with **dev **profile
+3. spring-boot-maven-plugin: run on discovery module with **dev** profile
 2. spring-boot-maven-plugin: repackage on backend module
-3. spring-boot-maven-plugin: run on backend module with **dev **profile
+3. spring-boot-maven-plugin: run on backend module with **dev** profile
 2. spring-boot-maven-plugin: repackage on monitoring module
-3. spring-boot-maven-plugin: run on monitoring module with **dev **profile
+3. spring-boot-maven-plugin: run on monitoring module with **dev** profile
 4. Run npm install on frontend module
 5. Run npm dev run config on frontend module
 
