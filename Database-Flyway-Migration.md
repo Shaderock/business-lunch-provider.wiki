@@ -10,10 +10,11 @@ FlyWay is being used in order to create migrations. Flyway is an industry leadin
 * db_user
 * db_password
 3. Create business-lunch-provider-db for db_user.
-4. Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
 ### Docker Compose
 1. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) _**database**_ service 
-2. Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
+
+Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
+
 # Migration versioning
 Flyway adheres to the following naming convention for migration scripts:
 **Prefix_Version__Description.sql**
