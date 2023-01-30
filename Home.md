@@ -8,3 +8,4 @@
 * [UX / UI Design](https://github.com/Shaderock/business-lunch-provider/wiki/UX-UI-Design)
 * [Database Flyway Migration](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration)
 * [Security](https://github.com/Shaderock/business-lunch-provider/wiki/Security)
+* [Functional View](https://github.com/Shaderock/business-lunch-provider/wiki/Functional-View)
