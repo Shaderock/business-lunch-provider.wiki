@@ -1,24 +1,47 @@
 # Technologies used
 ## Backend
 * Spring Boot 3
+* PosgreSQL
+* Spring Boot Admin 3
+* Spring Cloud Eureka Server
+* OpenAPI Swagger 3
+* Vault
 ## Frontend
 * Vue 3
 * Vuetify 3
 * npm
 * Vite
+
 # How to start project
 Initialize database as described on [Initialize Database](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration#initialize-database) page
 
+Create TOKEN_VAULT environment variable with any value
+
 ## IntelliJ IDEA Ultimate
 1. Clone git repository
-2. Run BackendApplication run config
-3. Run npm install on frontend module
-4. Run npm dev run config on frontend module
-5. Connect to http://localhost:4545
+2. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) (if database was installed manually, exclude it from services list)
+3. Run DiscoveryApplication.java with **dev **profile
+4. Run BackendApplication.java with **dev **profile
+5. Run MonitoringApplication.java with **dev **profile
+6. Run npm install on frontend module
+7. Run npm dev run config on frontend module
+8. Connect to http://localhost:4545
 ## Git / Maven / npm
 1. Clone git repository
+2. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) (if database was installed manually, exclude it from services list)
+2. spring-boot-maven-plugin: repackage on discovery module
+3. spring-boot-maven-plugin: run on discovery module with **dev **profile
 2. spring-boot-maven-plugin: repackage on backend module
-3. spring-boot-maven-plugin: run on backend module
+3. spring-boot-maven-plugin: run on backend module with **dev **profile
+2. spring-boot-maven-plugin: repackage on monitoring module
+3. spring-boot-maven-plugin: run on monitoring module with **dev **profile
 4. Run npm install on frontend module
 5. Run npm dev run config on frontend module
-6. Connect to http://localhost:4545
+
+## Apps urls
+Use user: admin, password: admin to connect to any service which requires authentication (except Vault - use your TOKEN_VAULT value there)
+* Web - http://localhost:4545
+* Spring Boot Admin - http://localhost:9999
+* OpenAPI Swagger - hhttp://localhost:8080/swagger-ui.html
+* Spring Cloud Eureka Server - http://localhost:8761
+* Vault - http://localhost:8200
