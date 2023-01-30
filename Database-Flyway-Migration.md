@@ -2,6 +2,7 @@
 FlyWay is being used in order to create migrations. Flyway is an industry leading database versioning framework that aims to unlock DevOps for the database. It strongly favors simplicity and convention over configuration.
 
 ## Initialize database
+### Manual installation
 1. Create system environment variables
 * _BLP_DP_USER_
 * _BLP_DB_PASS_
@@ -9,7 +10,9 @@ FlyWay is being used in order to create migrations. Flyway is an industry leadin
 3. Create user (should coincide with _BLP_DP_USER_).
 3. Create business-lunch-provider-db with user and password (should coincide with _BLP_DB_PASS_).
 4. Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
-
+### Docker Compose
+1. Run docker_compose.yml _**database **_ service
+2. Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
 # Migration versioning
 Flyway adheres to the following naming convention for migration scripts:
 **Prefix_Version__Description.sql**
