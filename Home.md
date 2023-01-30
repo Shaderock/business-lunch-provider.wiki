@@ -7,3 +7,4 @@
 * [Backlog](https://github.com/users/Shaderock/projects/1/views/5)
 * [UX / UI Design](https://github.com/Shaderock/business-lunch-provider/wiki/UX-UI-Design)
 * [Database Flyway Migration](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration)
+* [Security](https://github.com/Shaderock/business-lunch-provider/wiki/Security)
