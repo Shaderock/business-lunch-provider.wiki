@@ -42,6 +42,6 @@ Create TOKEN_VAULT environment variable with any value
 Use user: admin, password: admin to connect to any service which requires authentication (except Vault - use your TOKEN_VAULT value there)
 * Web - http://localhost:4545
 * Spring Boot Admin - http://localhost:9999
-* OpenAPI Swagger - hhttp://localhost:8080/swagger-ui.html
+* OpenAPI Swagger - http://localhost:8080/swagger-ui.html
 * Spring Cloud Eureka Server - http://localhost:8761
 * Vault - http://localhost:8200
