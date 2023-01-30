@@ -4,11 +4,12 @@ FlyWay is being used in order to create migrations. Flyway is an industry leadin
 ## Initialize database
 ### Manual installation
 1. Create system environment variables
-* _BLP_DP_USER_
-* _BLP_DB_PASS_
+
 2. Download latest PostgreSQL and install it on default port (5432) as service.
-3. Create user (should coincide with _BLP_DP_USER_).
-3. Create business-lunch-provider-db with user and password (should coincide with _BLP_DB_PASS_).
+3. Create user with credentials
+* db_user
+* db_password
+3. Create business-lunch-provider-db for db_user.
 4. Run Backend application. This way FlyWay will automatically create the required _blp_schema_ and apply migrations needed.
 ### Docker Compose
 1. Run [docker-compose.yml](https://github.com/Shaderock/business-lunch-provider/blob/master/backend-apps/docker-compose/dev-apps-only/docker-compose.yml) _**database**_ service 
