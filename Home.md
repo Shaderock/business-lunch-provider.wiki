@@ -1,4 +1,5 @@
 # Contents
+## General
 * [README](https://github.com/Shaderock/business-lunch-provider/blob/master/README.md)
 * [Repository](https://github.com/Shaderock/business-lunch-provider)
 * [Project Installation](https://github.com/Shaderock/business-lunch-provider/wiki/Project-Installation)
