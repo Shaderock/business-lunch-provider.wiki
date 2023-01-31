@@ -1,2 +1,2 @@
 # Layered architecture
-![Architecture](https://user-images.githubusercontent.com/46071888/215583642-4bda2233-d08f-4be6-9bbc-d43c8527bcaa.png)
+![Architecture](https://user-images.githubusercontent.com/46071888/215807342-4c179deb-3ae8-4792-8dbb-d733369b760c.jpg)
