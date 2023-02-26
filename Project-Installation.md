@@ -13,10 +13,9 @@
 * Vite
 
 # How to start project
-Initialize database as described on [Initialize Database](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration#initialize-database) page
-
-1. Create TOKEN_VAULT environment variable with any value
-2. mvn clean install backend module
+1. Initialize database as described on [Initialize Database](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration#initialize-database) page
+2. Create TOKEN_VAULT environment variable with any value
+3. mvn clean install backend module
 
 ## IntelliJ IDEA Ultimate
 1. Clone git repository
