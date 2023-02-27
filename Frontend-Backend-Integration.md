@@ -11,6 +11,6 @@
 | /api/sysadm/user        | PrivelegedUserController         | UserService           | 
 | /api/sysadm/organization| PrivelegedOrganizationController | SupplierService       | 
 | /api/sysadm/company     | PrivelegedCompanyController      | CompanyService        | 
-| /api/sysadm/supplier    | PrivelegedSupplierController     | SupplierService       | 
+| /api/sysadm/supplier    | PrivelegedSupplierController     | OrganizationService   | 
 
 
