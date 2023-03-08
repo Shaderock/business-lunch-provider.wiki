@@ -1,5 +1,6 @@
-This page provides a few test scenarios based on [Functional](https://github.com/Shaderock/business-lunch-provider/wiki/Functional-Requirements) and [Nonfunctional](https://github.com/Shaderock/business-lunch-provider/wiki/Nonfunctional-Requirements) requirements
+This page provides a few manual test cases based on [Functional](https://github.com/Shaderock/business-lunch-provider/wiki/Functional-Requirements) and [Nonfunctional](https://github.com/Shaderock/business-lunch-provider/wiki/Nonfunctional-Requirements) requirements and a test plan.
 
+# Manual Test Cases
 ## User can create a new account
 ### Preconditions
 The user is not logged in and has not created an account before.
@@ -46,3 +47,4 @@ The user is logged in, is an employee or a company admin and has added valid foo
 ### Expected result
 The user should receive an order confirmation with the details of the order and a notification that company admin should process his order
 
+# Test Plan
