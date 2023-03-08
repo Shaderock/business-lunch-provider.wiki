@@ -13,3 +13,6 @@
 * [Security](https://github.com/Shaderock/business-lunch-provider/wiki/Security)
 * [Database Flyway Migration](https://github.com/Shaderock/business-lunch-provider/wiki/Database-Flyway-Migration)
 * [Logging](https://github.com/Shaderock/business-lunch-provider/wiki/Logging)
+## Frontend
+[Frontend Backend Integration](https://github.com/Shaderock/business-lunch-provider/wiki/Frontend-Backend-Integration)
+[Frontend Admin Panel](https://github.com/Shaderock/business-lunch-provider/wiki/Frontend-Admin-Panel)
