@@ -47,4 +47,36 @@ The user is logged in, is an employee or a company admin and has added valid foo
 ### Expected result
 The user should receive an order confirmation with the details of the order and a notification that company admin should process his order
 
-# Test Plan
+# Basic Test Plan
+## Introduction
+This test plan covers the testing approach and methodologies to be used to ensure the quality of the web and mobile application for ordering business lunches. The purpose of this application is to provide an efficient and convenient interface for both business lunch delivery companies (suppliers) and companies that order business lunches. This test plan aims to outline the testing activities that will be carried out to ensure the application meets the functional and non-functional requirements and works as expected.
+
+## Test Objectives
+* Verify that the application meets the functional and non-functional requirements
+* Verify that the application is user-friendly and easy to use
+* Verify that the application is reliable and stable
+* Verify that the application is compatible with all supported platforms and devices
+* Verify that the application is secure and protects sensitive user data
+* Verify that the application performance is acceptable under normal and high load conditions
+## Test Environment
+* Web browsers: Chrome, Firefox, Safari, Edge
+* Operating systems: Windows 10, Android 12
+* Devices: Desktops, laptops, and smartphones
+* Internet connection: Stable broadband connection
+Testing Methodology
+* Manual testing: Test cases will be executed manually to ensure that the application meets the functional and non-functional requirements.
+* Regression testing: Tests will be executed to ensure that new changes or features do not negatively impact existing functionality.
+* Exploratory testing: Testers will perform exploratory testing to identify any unexpected behavior or usability issues that were not identified through formal testing.
+* Automated testing: Automated testing tools will be used to execute repetitive and time-consuming tests.
+## Testing Types
+* Functional testing: Test cases will be executed to verify that all functional requirements are met.
+* Non-functional testing: Test cases will be executed to verify that all non-functional requirements are met. This includes usability, reliability, compatibility, security, and performance testing.
+## Test Deliverables
+* Test plan document
+* Test cases document
+* Test execution report
+* Defect report
+## Test Schedule
+* Test preparation: 1 week
+* Test execution: 2 weeks
+* Test reporting: 1 week
