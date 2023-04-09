@@ -41,7 +41,7 @@ Token is cached via SharedPreferences class which allows to use it on the next s
 In case of an http unauthorized 401 exception, user is navigated to login screen and token gets removed.
 
 [AuthInterceptor.kt](https://github.com/Shaderock/business-lunch-provider/blob/master/android/BLPMini/data/src/main/java/com/shaderock/lunch/blpmini/data/datasource/network/token/AuthInterceptor.kt) is responsible to attach Bearer to HTTP Authorization Header
-
+[NetworkViewModel.kt](https://github.com/Shaderock/business-lunch-provider/blob/master/android/BLPMini/app/src/main/java/com/shaderock/lunch/blpmini/feature/network/NetworkViewModel.kt) may notify Views that user is not authorized
 # Network
 Application requires Internet connectivity. It automatically detects whether Internet is provided or not and blocks current screen with an alert.
 The following endpoints are being used for now (by Retrofit): 
