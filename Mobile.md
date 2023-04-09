@@ -55,3 +55,18 @@ The only data that is cached is JWT token after succeccful authorization. In ord
 
 All other models are requested on demand and are not cached but saved in memory (until restart).
 # UI
+## Dark Theme
+
+<img src="https://user-images.githubusercontent.com/46071888/230788210-c23c167b-8fab-40cf-ab44-ad003178d92b.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787905-4c3b0637-8f86-4660-92b7-0ecaa94a0bd9.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787894-e3f35120-df29-457a-b225-f9e67d59f2cb.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787901-baf7c024-9ac4-4a0d-82b2-b99e26fa1c7f.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787903-ccb43bd3-9bb1-465c-aaa1-146134dccfe0.png" width="200" height="450">
+
+## Light Theme
+
+<img src="https://user-images.githubusercontent.com/46071888/230787909-cfbb7b72-a154-426d-bd2e-705b568896fd.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787918-c0f4b0f5-28d6-4bdb-a504-0b2f3429bed3.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787907-82ca67c4-4b1a-45ee-a28a-843ed6155831.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230788215-30bd30af-ccc1-4978-ba4e-c95afa5cb804.png" width="200" height="450">
+<img src="https://user-images.githubusercontent.com/46071888/230787916-62e9024b-a2bf-4762-9757-8fcf30b841b4.png" width="200" height="450">
