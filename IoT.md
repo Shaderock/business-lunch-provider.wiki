@@ -7,6 +7,7 @@ The IoT module functionality consists of sending a request to a specific company
 Outputs: 2 LEDs
 * green (successful response)
 * red (error response)
+
 Inputs: 
 * 1 button - to send a request
 
