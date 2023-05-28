@@ -17,4 +17,5 @@ Change WiFi ssid, password, url and pins as desired according to the scheme.
 
 # Demo
 This version of code works with ESP32 and sends request to a dummyjson but the idea remains the same as you would just need to change variables values to make it work with the project. Nevertheless, it is possible to try out the idea without assembling a schema.
+
 [Demo project (WokWi.com)](https://wokwi.com/projects/365343800669539329)
